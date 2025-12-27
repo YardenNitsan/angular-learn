@@ -1,0 +1,26 @@
+<h1>if-else-control-flow works!</h1>
+
+<!-- @if(val == 10){
+    <div style="background-color: green; height: 200px; width: 200px"> 
+
+    </div>
+} -->
+<button (click)="hide()">Hide</button>
+<button (click)="show()">Show</button>
+<button (click)="toggle()">{{ display?'hide':'show' }}</button>
+@if(display){
+    <div style="background-color: green; height: 200px; width: 200px"> 
+
+    </div>
+}
+
+<hr>
+
+<button (click)="toggleDivs()">Toggle Divs</button>
+
+@if(displayOneDiv){
+    <div style="background-color: blue; width:100px; height: 100px;"></div>
+}
+@else{
+    <div style="background-color: red; width:100px; height: 100px;"></div>   
+}

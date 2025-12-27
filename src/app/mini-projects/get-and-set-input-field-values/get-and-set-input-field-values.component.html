@@ -1,0 +1,12 @@
+<h1>Get and Set input field values</h1>
+<h2>{{username}}</h2>
+<input 
+  value="{{username}}" 
+  (input)="getUserName($event)" 
+  type="text" 
+  #userNameField
+  placeholder="enter user name please"
+>
+<br><br>
+<button (click)="setUserName()">Set user name</button>
+<button (click)="getUserNameWithTemplate(userNameField.value)">Get user name</button>

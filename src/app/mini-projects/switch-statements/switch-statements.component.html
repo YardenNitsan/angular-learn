@@ -1,0 +1,28 @@
+<h1>switch-statements works!</h1>
+<button (click)="handleColor('red')">Change Color</button>
+<button (click)="handleColor('green')">Change Color</button>
+<button (click)="handleColor('blue')">Change Color</button>
+<button (click)="handleColor('yellow')">Change Color</button>
+
+<input type="text" placeholder="enter color please"
+    #inputColor
+>
+<button (click)="handleColorButton(inputColor.value)">select color</button>
+
+@switch(color){
+    @case('red'){
+        <h1 style="background-color: red;">Red Color</h1>
+    }
+    @case('blue'){
+        <h1 style="background-color: blue;">Blue Color</h1>
+    }
+    @case('yellow'){
+        <h1 style="background-color: yellow;">Yellow Color</h1>
+    }
+    @case('green'){
+        <h1 style="background-color: green;">Green Color</h1>
+    }
+    @default{
+        <h1 style="background-color: black; color:wheat">No color match</h1>
+    }
+}
